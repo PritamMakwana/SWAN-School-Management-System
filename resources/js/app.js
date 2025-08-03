@@ -1,0 +1,12 @@
+require('./bootstrap.js');
+require('./theme.js')
+require('./validate.js');
+require('moment');
+require('./datetimepicker.js');
+require('datatables.net-bs4');
+require('sweetalert');
+require('./global.js');
+require('./calendar.js');
+require('select2');
+require('./fullcalendar');
+require('./cropper');

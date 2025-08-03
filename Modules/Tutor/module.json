@@ -1,0 +1,11 @@
+{
+    "name": "Tutor",
+    "alias": "tutor",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Tutor\\Providers\\TutorServiceProvider"
+    ],
+    "files": []
+}

@@ -1,0 +1,15 @@
+{
+    "Profile": true,
+    "Configurations": true,
+    "User": true,
+    "Home": true,
+    "Video": true,
+    "Parent": true,
+    "Tutor": true,
+    "Subject": true,
+    "Division": true,
+    "School": true,
+    "Avatar": true,
+    "Notification": true,
+    "Page": true
+}
